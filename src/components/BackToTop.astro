@@ -5,7 +5,7 @@
 <script>
   const backToTop = document.querySelector<HTMLButtonElement>("#back-to-top");
   const updateVisibility = () => {
-    if (backToTop) backToTop.dataset.visible = window.scrollY > 300 ? "true" : "false";
+    if (backToTop) backToTop.dataset.visible = document.querySelector(".article-prose") && window.scrollY > 300 ? "true" : "false";
   };
   backToTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   window.addEventListener("scroll", updateVisibility, { passive: true });
