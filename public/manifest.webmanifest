@@ -1,7 +1,7 @@
 {
   "name": "minastro",
   "short_name": "minastro",
-  "description": "A static preview of the Minastro personal site template.",
+  "description": "A personal-site theme built with Astro and EmDash.",
   "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
   "start_url": "/",
   "background_color": "#1d1f21",
